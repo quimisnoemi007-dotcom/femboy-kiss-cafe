@@ -26,21 +26,6 @@ El sistema deberá cumplir con las siguientes funcionalidades:
 
 - Lenguaje de programación: Java.
 - Entorno de desarrollo: IDE compatible con Java.
-- Estructuras de control: if-else, switch, while y do-while.
+- Estructuras de control
 
 ## 3. Diagrama de flujo de la aplicación
-
-**Descripción del proceso:**
-
-1. **Inicio:** El sistema comienza su ejecución.
-2. **Mostrar menú principal:** Se presentan las categorías disponibles: bebidas, postres y alimentos.
-3. **Seleccionar categoría:** El usuario ingresa la categoría que desea consultar.
-4. **Validar categoría:** Si la opción es válida, se muestran los productos correspondientes. Si no es válida, aparece un mensaje de error porque se ingresó una opción que no pertenece al menú y se solicita nuevamente la selección.
-5. **Seleccionar producto:** El usuario elige un producto de la categoría seleccionada. Si el producto existe, se continúa con el pedido; de lo contrario, se muestra un error porque el producto no está disponible en esa categoría y se solicita otra selección.
-6. **Ingresar cantidad:** Se solicita la cantidad de unidades que desea comprar el cliente. Si es mayor que cero, se continúa; si es cero o negativa, se muestra un mensaje de error y se solicita nuevamente.
-7. **Agregar producto al pedido:** Se calcula el importe del producto multiplicando su precio por la cantidad solicitada y se añade al pedido.
-8. **Agregar otro producto:** Si el cliente desea otro producto, regresa al menú de categorías. Si no, continúa con el cálculo de la compra.
-9. **Calcular compra:** El sistema calcula el subtotal, el IVA y el total que deberá pagar el cliente.
-10. **Mostrar resumen:** Se presenta el detalle de los productos seleccionados, sus cantidades, precios y el valor total.
-11. **Realizar otro pedido:** Si el cliente desea realizar otra compra, regresa al menú principal. Si no, se muestra un mensaje de agradecimiento y finaliza el programa.
-12. **Fin:** Termina la ejecución del sistema.
