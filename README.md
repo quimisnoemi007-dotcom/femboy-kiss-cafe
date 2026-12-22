@@ -2,6 +2,15 @@
 
 **Sistema de pedidos y ventas de una cafetería temática**
 
+## Integrantes
+
+1. CABRERA CALDERON SCARLETH LILIANA
+2. CAMPOVERDE LIRIO DANA GENESIS
+3. MORA PILAY DANIELA MISHELLE
+4. MORENO MUÑIZ EVELIN STEFANI
+5. QUIMIS ARAUJO ALLISON NOEMÍ
+6. SANCHEZ LITARDO ARIANNA FERNANDA
+
 ## 1. Contexto del problema
 
 Femboy Kiss Café es una cafetería temática inspirada en la estética cute y la cultura femboy, que ofrece una variedad de bebidas, postres y alimentos en un ambiente creativo e inclusivo. Debido a la variedad de productos y combinaciones que pueden solicitar los clientes, el establecimiento necesita una herramienta que facilite la gestión de los pedidos y el cálculo de las compras. Actualmente, realizar estos procesos manualmente puede ocasionar errores en los precios, las cantidades y los valores totales. Por esta razón, se propone desarrollar un sistema en Java que permita visualizar el menú, seleccionar productos, registrar cantidades, calcular automáticamente los valores de cada pedido y generar un resumen de la compra de manera rápida y organizada.
