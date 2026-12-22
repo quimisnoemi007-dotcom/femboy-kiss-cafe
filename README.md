@@ -29,4 +29,4 @@ El sistema deberá cumplir con las siguientes funcionalidades:
 - Estructuras de control
 
 ## 3. Diagrama de flujo de la aplicación
-![Diagrama de Flujo](assets/Diagrama_Femboy_Kiss_Café.drawio(1).png)
+![Diagrama de Flujo](assets/DDF.png)
